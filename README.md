@@ -64,9 +64,9 @@ Create `backend/.env` with the following variables:
 
 ```dotenv
 PORT=4000
-DATABASE_URL=postgres://mindjam:mindjam@localhost:5432/mindjam
-TEST_DATABASE_URL=postgres://mindjam:mindjam@localhost:5432/mindjam_test
-JWT_SECRET=replace-with-a-long-random-secret
+DATABASE_URL=postgres://dbname:password@localhost:5432/mindjam
+TEST_DATABASE_URL=postgres://dbname:password@localhost:5432/mindjam_test
+JWT_SECRET=""
 ADMIN_EMAIL=admin@stubly.dev
 ADMIN_PASSWORD=admin123
 CORS_ORIGIN=http://localhost:5173
