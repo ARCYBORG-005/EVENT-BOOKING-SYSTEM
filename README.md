@@ -329,7 +329,7 @@ Ran all test suites.
 
 ### Tools used
 - **Claude (Anthropic)** was my main assistant for planning, code generation, debugging and tests.
-- [Add any other tool you really used, such as Copilot or ChatGPT. Delete this line if none.]
+-[antigravity for coding,cline for vscode,kilo for vscode]
 
 ### How I used them
 - **Planning:** I gave Claude the assessment PDF and discussed the design. We chose Node.js/TypeScript with Express, PostgreSQL and React with Tailwind. We designed booking as one conditional `UPDATE` inside a transaction, so two users can never take the same last ticket.
