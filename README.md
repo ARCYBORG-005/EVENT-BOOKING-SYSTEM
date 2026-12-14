@@ -1,5 +1,7 @@
 # mindjam – Event Ticket Booking System    https://github.com/ARCYBORG-005/KATA-EVENT-BOOKING-SYSTEM.git
 
+https://kata-event-booking-system-caxy.vercel.app/bookings
+
 **mindjam** is a full-stack event ticket booking platform that enables users to discover, browse, and book tickets for upcoming events while providing administrators with complete event and analytics management. The system implements a React + Vite + Tailwind frontend, a Node.js + Express + TypeScript backend, and PostgreSQL with transactional booking operations.
 
 ---
